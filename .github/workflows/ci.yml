@@ -26,7 +26,7 @@ jobs:
           go-version: "1.26"
 
       - name: Install golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: v2.11
           # The action manages the pinned binary; the repository command below runs the check.
